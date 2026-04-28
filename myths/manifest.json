@@ -1,0 +1,14 @@
+{
+	"id": "Myths",
+	"name": "Myths",
+	"display_name": "Jokers from Myths",
+	"author": ["Amaterasu"],
+	"description": "Adds Jokers from Myths",
+	"prefix": "myths",
+	"main_file": "jokertrader.lua",
+	"priority": 0,
+	"version": "1.0.0",
+	"dependencies": [
+		"Steamodded"
+	]
+}
